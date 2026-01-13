@@ -34,6 +34,7 @@ This dashboard helps stakeholders monitor performance, identify trends, and supp
 
 ---
 
+
 ## 🛠️ Tools & Technologies Used
 - Data Visualization Tool: **Power BI**
 - Data Source: CSV / Excel Dataset
@@ -59,3 +60,11 @@ The dataset contains information related to:
 - Seasonal trends are visible in shipment and sales data
 - Certain months show significant growth in sales and shipments
 
+---
+## 📊 Dashboard Preview
+
+
+<img width="1299" height="736" alt="Screenshot 2026-01-13 233557" src="https://github.com/user-attachments/assets/99138f80-fd20-48e7-b6b7-126c417dd5f1" />
+
+This dashboard provides insights into global sales, shipment performance,
+team-wise box distribution, and monthly trends.
